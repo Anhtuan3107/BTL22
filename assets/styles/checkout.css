@@ -1,0 +1,352 @@
+/* Reset mặc định */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Container chính */
+.checkout-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề */
+.checkout-title {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Bố cục chính (chia 2 cột) */
+.checkout-wrapper {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Cột bên trái: Thông tin giỏ hàng */
+.cart-summary {
+    flex: 1;
+    min-width: 300px;
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+.cart-items {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e7eb;
+    position: relative;
+}
+
+.cart-item.out-of-stock {
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.cart-item-image img {
+    width: 60px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item-image .no-image {
+    width: 60px;
+    height: 90px;
+    background: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-style: italic;
+    border-radius: 6px;
+}
+
+.cart-item-details h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.cart-item-details p {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 5px;
+}
+
+.cart-item-details p span {
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.cart-item-details .subtotal {
+    color: #e74c3c;
+    font-weight: 600;
+}
+
+.cart-item-details input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.cart-item-details .stock-status {
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.remove-button {
+    background: #dc2626;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.remove-button:hover {
+    background: #b91c1c;
+}
+
+.total-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: #e5e7eb;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.total-price .price {
+    color: #e74c3c;
+}
+
+/* Định dạng mã QR dưới "Tổng cộng" */
+#qr-code-container {
+    margin-top: 20px;
+    text-align: center; /* Căn giữa mã QR và checkbox */
+}
+
+#qr-code-image {
+    border: 1px solid #ddd;
+    padding: 5px;
+    background: #fff;
+    max-width: 700px; /* Tăng kích thước mã QR */
+    display: block; /* Đảm bảo hình ảnh hiển thị đúng */
+    margin: 0 auto; /* Căn giữa hình ảnh */
+}
+
+#qr-confirmation {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #2c3e50;
+}
+
+#qr-confirmation label {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Căn giữa checkbox và văn bản */
+    gap: 8px;
+}
+
+#qr-confirmation input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+/* Nút "Quay lại giỏ hàng" */
+.action-buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-to-cart {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #3b82f6;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.back-to-cart:hover {
+    background: #2563eb;
+}
+
+/* Cột bên phải: Form thanh toán */
+.checkout-form {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.form-group label .required {
+    color: #e74c3c;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #2c3e50;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-group input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.date-group {
+    display: flex;
+    gap: 10px;
+}
+
+.date-group select {
+    flex: 1;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 14px;
+    background: #10b981;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.checkout-button:hover {
+    background: #059669;
+    transform: translateY(-2px);
+}
+
+.checkout-button:active {
+    transform: translateY(0);
+}
+
+.checkout-button:disabled {
+    background: #d1d5db;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Thông báo lỗi và thành công */
+.error-message,
+.success-message {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.error-message {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.success-message {
+    background: #d1fae5;
+    color: #059669;
+    border: 1px solid #6ee7b7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .checkout-wrapper {
+        flex-direction: column;
+    }
+
+    .cart-summary,
+    .checkout-form {
+        width: 100%;
+    }
+
+    #qr-code-image {
+        max-width: 300px; /* Giảm kích thước mã QR trên màn hình nhỏ */
+    }
+}

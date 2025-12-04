@@ -1,0 +1,131 @@
+/* Reset và font cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1E90FF, #4169E1);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container chính */
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Thẻ đăng nhập */
+.login-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Tiêu đề */
+h1 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Nhóm form */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: #555;
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+    border-color: #1E90FF;
+    box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+    outline: none;
+}
+
+/* Nút đăng nhập */
+.login-btn {
+    background: #1E90FF;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+}
+
+.login-btn:hover {
+    background: #4169E1;
+    transform: translateY(-2px);
+}
+
+/* Thông báo lỗi */
+.error-message {
+    color: #DC3545;
+    font-size: 0.75rem;
+    text-align: left;
+    margin: 0.25rem 0 0.75rem;
+    display: none;
+}
+
+/* Liên kết đăng ký */
+.register-link {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #666;
+    text-align: center;
+}
+
+.register-link a {
+    color: #4169E1;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+    color: #1E90FF;
+}
+
+/* Hiệu ứng */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-card { padding: 1.5rem; max-width: 90%; }
+    h1 { font-size: 1.5rem; }
+    input, .login-btn { padding: 0.625rem; font-size: 0.8125rem; }
+}

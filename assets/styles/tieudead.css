@@ -1,0 +1,142 @@
+.admin-header {
+    background: #fff; /* Màu nền trắng */
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd; /* Viền dưới nhẹ */
+}
+
+.admin-header-container {
+    display: flex;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.admin-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333; /* Màu chữ đen đậm cho logo */
+    margin: 0;
+}
+
+.logo-link {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.search-form {
+    flex: 1;
+    max-width: 500px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5; /* Nền xám nhạt */
+    border-radius: 20px; /* Bo góc tròn */
+    overflow: hidden;
+    padding: 5px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+}
+
+.search-btn {
+    background: transparent;
+    border: none;
+    color: #666; /* Màu xám cho biểu tượng kính lúp */
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.search-btn:hover {
+    color: #007bff; /* Đổi màu xanh khi hover */
+}
+
+.admin-nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.admin-nav-links li {
+    margin: 0;
+}
+
+.admin-nav-links a {
+    color: #007bff; /* Màu xanh cho liên kết */
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.admin-nav-links a:hover {
+    color: #0056b3; /* Màu xanh đậm hơn khi hover */
+}
+
+.btn-logout {
+    color: #007bff; /* Màu xanh cho nút đăng xuất */
+}
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart-text {
+    display: inline;
+}
+
+.cart-count {
+    background: #007bff; /* Vòng tròn xanh */
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+    line-height: 1;
+}
+
+/* Loại bỏ menu hamburger */
+.admin-hamburger, .bar {
+    display: none; /* Không cần menu hamburger trong giao diện này */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-header-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .search-form {
+        order: 3;
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .admin-nav-links {
+        gap: 10px;
+    }
+
+    .admin-nav-links a {
+        font-size: 12px;
+    }
+
+    .admin-title, .logo-link {
+        font-size: 1.2rem;
+    }
+}

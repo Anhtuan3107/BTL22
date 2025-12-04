@@ -1,0 +1,96 @@
+/* footer.css */
+.footer {
+    background-color: #f8f8f8;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.footer-section i {
+    margin-right: 8px;
+    color: #333; /* Màu icon */
+    font-size: 16px;
+    width: 20px; /* Đảm bảo icon căn đều */
+    text-align: center;
+}
+
+.footer-section ul {
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    color: #666;
+    list-style: none;
+}
+
+.footer-section a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #007bff;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.footer-copyright {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 12px;
+    color: #999;
+    margin-top: 20px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section p {
+        justify-content: center; /* Căn giữa icon và text trên mobile */
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}

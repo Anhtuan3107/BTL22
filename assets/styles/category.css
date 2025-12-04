@@ -1,0 +1,143 @@
+/* category.css */
+
+/* Tổng thể container */
+.category-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff; /* Nền trắng giống trong ảnh */
+}
+
+/* Tiêu đề danh mục */
+.category-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Danh sách sách (grid layout) */
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Kích thước thẻ nhỏ hơn, giống ảnh */
+    gap: 20px;
+}
+
+/* Thẻ sách */
+.book-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+    border-radius: 10px; /* Bo góc giống trong ảnh */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ */
+    transition: transform 0.2s ease-in-out;
+}
+
+.book-item:hover {
+    transform: scale(1.03); /* Phóng to nhẹ khi hover */
+}
+
+/* Hình ảnh sách */
+.book-image {
+    max-width: 100%;
+    height: 200px; /* Chiều cao cố định giống trong ảnh */
+    object-fit: cover; /* Đảm bảo ảnh không bị méo */
+    border-radius: 5px; /* Bo góc nhẹ cho ảnh */
+}
+
+/* Tiêu đề sách */
+.book-title {
+    font-size: 16px; /* Kích thước chữ nhỏ hơn, giống ảnh */
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.book-title a {
+    color: #0056b3; /* Màu xanh dương giống trong ảnh */
+    text-decoration: none;
+}
+
+.book-title a:hover {
+    text-decoration: underline; /* Gạch chân khi hover */
+}
+
+/* Giá sách */
+.book-price {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Khoảng cách giữa các phần tử */
+}
+
+.original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 14px; /* Nhỏ hơn giá giảm */
+}
+
+.discount-price {
+    color: #e74c3c; /* Màu đỏ giống trong ảnh */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.discount-percentage {
+    background-color: #e74c3c; /* Màu đỏ giống trong ảnh */
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 12px; /* Bo tròn giống thẻ giảm giá trong ảnh */
+    font-weight: normal;
+}
+
+/* Giá thông thường (khi không có giảm giá) */
+.normal-price {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Nút "Mua ngay" */
+.buy-button {
+    display: inline-block;
+    padding: 8px 20px; /* Kích thước lớn hơn, giống trong ảnh */
+    background-color: #0056b3; /* Màu xanh dương giống trong ảnh */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #003d82; /* Màu xanh đậm hơn khi hover */
+}
+
+/* Thông báo đăng nhập */
+.login-required {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.login-required a {
+    color: #0056b3; /* Màu xanh dương giống website */
+    text-decoration: none;
+}
+
+.login-required a:hover {
+    text-decoration: underline;
+}
+
+/* Thông báo không có sách */
+.no-books {
+    font-size: 18px;
+    color: #777;
+    text-align: center;
+    margin-top: 20px;
+}

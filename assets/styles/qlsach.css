@@ -1,0 +1,264 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #1e272e;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Container chính */
+.container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Tiêu đề */
+h1 {
+    text-align: center;
+    color: #1e272e;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Thông báo */
+.message {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+    box-shadow: 0 2px 5px rgba(0, 100, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Hiệu ứng fadeIn cho thông báo */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Nút thêm sách */
+.btn-add {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #28a745;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add:hover {
+    background: #218838;
+}
+
+/* Bảng danh sách sách */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background: #333;
+    color: #fff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+}
+
+/* Định dạng cột "Tên Sách" */
+td:nth-child(2) {
+    font-weight: 500;
+}
+
+.book-title-link {
+    color: #007bff;
+    text-decoration: none;
+    transition: text-decoration 0.3s ease;
+}
+
+.book-title-link:hover {
+    text-decoration: underline;
+}
+
+tbody tr {
+    background-color: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff; /* Không có màu nền xen kẽ */
+}
+
+/* Ảnh sách */
+.book-image {
+    max-width: 50px;
+    height: 70px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* Cột Thao Tác */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Nút thao tác */
+.btn-delete {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+    background: #dc3545;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    background: #bd2130;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .container {
+        width: 98%;
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 10px 12px;
+    }
+
+    .btn-add {
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    table {
+        font-size: 0.9rem;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 8px 10px;
+    }
+
+    .action-buttons {
+        gap: 5px;
+    }
+
+    .btn-delete {
+        padding: 5px 10px;
+        font-size: 0.85rem;
+    }
+
+    .book-image {
+        max-width: 40px;
+        height: 60px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-add {
+        width: 100%;
+        text-align: center;
+        padding: 8px;
+        justify-content: center;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .btn-delete {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .book-image {
+        max-width: 35px;
+        height: 50px;
+    }
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.pagination-link {
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #007bff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.pagination-link:hover {
+    background: #f1f1f1;
+}
+
+.pagination-link.active {
+    background: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}
+
+@media (max-width: 768px) {
+    .pagination {
+        flex-wrap: wrap;
+    }
+    .pagination-link {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+}
